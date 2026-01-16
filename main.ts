@@ -7,8 +7,8 @@
 
 // This function asks the user for specifically numeric input and repeats until the input is numeric.
 function numericInput(message: string): number {
-  // Loop
-  while (true) {
+  // for (;;) creates an infinite loop while satisfying the linter. Syntax from https://eslint.org/docs/latest/rules/no-constant-condition#rule-details
+  for (;;) {
     // https://www.w3tutorials.net/blog/in-typescript-how-to-check-if-a-string-is-numeric/
     const NUMERIC_REGEX: RegExp = /^[-+]?(\d+\.\d+|\d+|\.\d+)([eE][-+]?\d+)?$/;
     let input: string = prompt(message) || "";
@@ -39,7 +39,8 @@ function numericInput(message: string): number {
 function categoricalInput(message: string, presetCategories: string[], customCategories: string[]): string {
   // Maximum length for custom categories.
   const MAX_INPUT_LENGTH: number = 20;
-  while (true) {
+  // Loop
+  for (;;) {
     let input: string = prompt(message) || "";
     input = input.trim();
     if (input.length == 0) {
