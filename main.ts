@@ -2,7 +2,7 @@
  * @author Nicholas Sun
  * @version 1.0.0
  * @date 2025-12-16
- * @fileoverview This program is a budgeeting application.
+ * @fileoverview This program is a budgeting application.
  */
 
 // This function asks the user for specifically numeric input and repeats until the input is numeric.
